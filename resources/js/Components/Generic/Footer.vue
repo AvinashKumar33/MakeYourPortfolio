@@ -52,7 +52,7 @@ const portfolioStore = usePortfolioStore();
                 >
                 <a
                     aria-label="linkedin"
-                    href="https://www.linkedin.com/in/james-dordoy-a80686110/"
+                    href=""
                     rel="noreferrer"
                     target="_blank"
                 >
@@ -69,7 +69,7 @@ const portfolioStore = usePortfolioStore();
                 >
                 <a
                     aria-label="github"
-                    href="https://github.com/jamesdordoy"
+                    href=""
                     rel="noreferrer"
                     target="_blank"
                 >
@@ -86,7 +86,7 @@ const portfolioStore = usePortfolioStore();
                 >
                 <a
                     aria-label="jsfiddle"
-                    href="https://jsfiddle.net/user/JamesDordoy/fiddles/"
+                    href=""
                     rel="noreferrer"
                     target="_blank"
                 >
@@ -99,7 +99,7 @@ const portfolioStore = usePortfolioStore();
             </p>
         </div>
         <div class="varela w-full py-6 text-center text-gray-400 sm:text-left lg:w-1/3 lg:py-0 lg:pt-2 lg:text-center">
-            <h3 :class="`text-${portfolioStore.primaryThemeTextColour}`">&copy; James Dordoy</h3>
+            <h3 :class="`text-${portfolioStore.primaryThemeTextColour}`">&copy; Avinash kumar</h3>
             <p class="my-2">{{ new Date().getFullYear() }}</p>
         </div>
         <div class="w-full lg:w-1/3">

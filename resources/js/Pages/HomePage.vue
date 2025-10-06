@@ -68,20 +68,21 @@ const closeSettings = () => {
         </div>
 
         <div class="items-top relative min-h-screen flex-auto sm:pt-0">
-            <div class="py-18 relative min-h-screen w-full">
-                <RetroBackground />
+          <div class="py-18 relative min-h-screen w-full">
+    <RetroBackground />
 
-                <div class="absolute left-1/2 top-1/2 w-1/2 -translate-x-1/2 -translate-y-1/2 transform lg:w-1/3">
-                    <div
-                        class="front-into w-full md:mx-0 md:p-8"
-                        :class="`border-${portfolioStore.primaryThemeColour}-${portfolioStore.primaryThemeColourShade}`"
-                    >
-                        <h1 class="varela text-2xl sm:text-3xl md:text-4xl">James Dordoy</h1>
-                        <h2 class="varela sm:text-1xl text-lg md:text-2xl">Full Stack Developer</h2>
-                        <p class="varela md:text-1xl sm:text-1xl">From Essex</p>
-                    </div>
-                </div>
-            </div>
+    <div class="absolute left-1/2 top-1/2 w-1/2 -translate-x-1/2 -translate-y-1/2 transform lg:w-1/3">
+        <div
+            class="front-into w-full md:mx-0 md:p-8"
+            :class="`border-${portfolioStore.primaryThemeColour}-${portfolioStore.primaryThemeColourShade}`"
+        >
+            <h1 class="varela text-2xl sm:text-3xl md:text-4xl">Avinash Kumar</h1>
+            <h2 class="varela sm:text-1xl text-lg md:text-2xl">Web Developer</h2>
+            <p class="varela md:text-1xl sm:text-1xl">From Bokaro Steel City</p>
+        </div>
+    </div>
+</div>
+
 
             <div
                 class="w-full px-10 py-24"

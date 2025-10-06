@@ -17,40 +17,30 @@ const portfolioStore = usePortfolioStore();
         >
             About Me
         </h2>
-        <p
-            class="mb-8 text-center text-xl"
-            :class="`text-${portfolioStore.primaryThemeTextColour}`"
-        >
-            Hey, my name is James and im a Software Engineer living in Essex. I have been developing software for over a decand and a half and i have a large range of experience from creating simple Android applications, static websites
-            and Microsoft Excel dashboards to working on larger scale S.a.s.S., C.M.S. and C.R.M. applications using PHP, Inertia,
-            Laravel with Vue.js and Typescript.
-        </p>
+       <p
+    class="mb-8 text-center text-xl"
+    :class="`text-${portfolioStore.primaryThemeTextColour}`"
+>
+    Hi, I'm Avinash Kumar, a dedicated Web Developer based in Bokaro Steel City. With over 3 years of professional experience and a 6-month internship, I specialize in Laravel, JavaScript, jQuery, MySQL, and front-end technologies like HTML, CSS, and Bootstrap. I’m passionate about building scalable and maintainable web applications, and I have strong skills in OOP, problem-solving, and using Git for version control. I'm always eager to learn and stay current with industry trends, and I thrive in both individual and team environments.
+</p>
+
         <br />
-        <p
-            class="mb-8 text-center text-xl"
-            :class="`text-${portfolioStore.primaryThemeTextColour}`"
-        >
-            Since leaving University, i have mainly been working with PHP &amp; Laravel. I also have a solid background
-            in JavaScript &amp; Java but picking up a difference language isn't a problem. I am proficient at writing 
-            procedural, functional and object orianted code which provides many different techniques for cleaning up my
-            work. I am currently picking up TypeScript and enjoying the benefits as it enables me to write stricter code
-            to overcome some of the limitations that JavaScript present such as Type Inference.
-        </p>
-        <div class="mb-8 flex items-center justify-center">
-            <img
-                src="/storage/images/me.jpeg"
-                alt="James Dordoy - Me"
-                class="rounded-full"
-            />
-        </div>
-        <p
-            class="text-center text-xl"
-            :class="`text-${portfolioStore.primaryThemeTextColour}`"
-        >
-            I am a huge Snooker fan and also enjoying playing competitive First Person Shooter games. I also like
-            learning about hardware and electronics and would love to pick up more basics to create simple robots. I
-            have always wanted to learn to play a musical instrument or make YouTube tutorials based on my programming
-            knowledge but have never got around to it.
-        </p>
+       <p
+    class="mb-8 text-center text-xl"
+    :class="`text-${portfolioStore.primaryThemeTextColour}`"
+>
+    Over the past 3+ years, I have been working primarily with Laravel for back-end development, along with strong experience in JavaScript, jQuery, MySQL, HTML, CSS, and Bootstrap for the front end. I have a solid understanding of object-oriented programming and data structures, and I’m comfortable writing clean, maintainable, and scalable code. I'm also experienced in using Git for version control and enjoy exploring new technologies and best practices to continuously improve my skill set. Recently, I’ve been focused on building efficient web applications, managing API integrations, and mentoring junior developers.
+</p>
+
+       <div class="mb-8 flex items-center justify-center">
+  
+</div>
+<p
+    class="text-center text-xl"
+    :class="`text-${portfolioStore.primaryThemeTextColour}`"
+>
+    Outside of web development, I enjoy exploring new technologies, watching tech tutorials, and staying updated with the latest trends in software and innovation. I'm also passionate about problem-solving, learning new programming concepts, and continuously improving my skills. In my free time, I like to read about productivity, tech gadgets, and occasionally play strategy or puzzle-based games to sharpen my thinking.
+</p>
+
     </section>
 </template>

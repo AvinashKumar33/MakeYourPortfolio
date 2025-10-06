@@ -15,7 +15,7 @@ class ProjectTableSeeder extends Seeder
                 'name' => 'Portfolio',
                 'description' => 'My Website Portfolio',
                 'owner' => 'Me',
-                'link' => 'https://www.jamesdordoy.co.uk',
+                'link' => 'https://www.name.co',
             ]
         );
 
@@ -25,7 +25,7 @@ class ProjectTableSeeder extends Seeder
                 'description' => 'VueFire SPA, Vue Cli 3, Tailwind.css.',
                 'owner' => 'Me',
                 'icon' => '/storage/images/projects/simple-shopping.png',
-                'link' => 'https://shopping.jamesdordoy.co.uk',
+                'link' => 'https://shopping.name.co',
             ]
         );
 
@@ -35,7 +35,7 @@ class ProjectTableSeeder extends Seeder
                 'description' => 'A Vue.js datatable component for Laravel that works with Bootstrap.',
                 'owner' => 'Me',
                 'icon' => '/storage/images/projects/bootstrap-datatable.png',
-                'link' => 'https://github.com/jamesdordoy/laravel-vue-datatable',
+                'link' => '',
                 'private' => 0,
             ]
         );
@@ -76,7 +76,7 @@ class ProjectTableSeeder extends Seeder
                 'description' => 'A simple Forward Chaining Engine written in PHP and makes use of the Symfony expressions language',
                 'owner' => 'Me',
                 'icon' => '/storage/images/projects/PHPBinaryTree.png',
-                'link' => 'https://github.com/jamesdordoy/PHP-Forward-Chaining',
+                'link' => '',
                 'private' => 0,
             ]
         );

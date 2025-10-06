@@ -43,7 +43,7 @@ const submit = async () => {
                 <input
                     v-model="form.email"
                     type="email"
-                    placeholder="john@example.com"
+                    placeholder="avinash@example.com"
                     aria-label="Email Address"
                     class="mr-3 w-full border-none border-transparent bg-transparent px-2 py-1 leading-tight focus:border-transparent focus:ring-0"
                     :class="`text-${portfolioStore.primaryThemeTextColour}`"

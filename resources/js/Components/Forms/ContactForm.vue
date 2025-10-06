@@ -67,7 +67,7 @@ const submit = async () => {
                         v-model="form.name"
                         type="text"
                         name="name"
-                        placeholder="John Smith"
+                        placeholder="Avinash Kumar"
                         :class="`bg-${portfolioStore.primaryThemeBgDarker} text-${portfolioStore.primaryThemeTextColour} focus:bg-${portfolioStore.primaryThemeBgDarkest}`"
                         class="block w-full appearance-none border-none px-4 py-3 leading-tight focus:outline-none"
                         @change="form.validate('name')"
@@ -100,7 +100,7 @@ const submit = async () => {
                         type="email"
                         class="block w-full appearance-none border-none px-4 py-3 leading-tight focus:outline-none"
                         :class="`bg-${portfolioStore.primaryThemeBgDarker} text-${portfolioStore.primaryThemeTextColour} focus:bg-${portfolioStore.primaryThemeBgDarkest}`"
-                        placeholder="john@example.com"
+                        placeholder="avinash@example.com"
                         @change="form.validate('email')"
                     />
                 </div>

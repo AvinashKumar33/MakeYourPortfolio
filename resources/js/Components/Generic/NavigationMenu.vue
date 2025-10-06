@@ -37,7 +37,7 @@ const closeMenu = () => {
                 <span
                     :class="`text-white`"
                     class="varela text-xl font-semibold tracking-tight"
-                    >James Dordoy</span
+                    >Avinash Kumar</span
                 >
             </div>
             <div class="block lg:hidden">
